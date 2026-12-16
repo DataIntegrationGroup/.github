@@ -1,3 +1,39 @@
+# Our North Star
+
+**One team. Trusted partners. Data and technology that help science serve New Mexico.**
+
+Data Integration Group is part of Data Services, one of three programs (with GIS and IT) in the Bureau's Geoscience Data and Technology Services (GDTS) group. The North Star gives us a shared direction, not a route. Each program sets its own plans and roadmaps under it.
+
+### Why we exist
+The Bureau's mission is turning scientific research into knowledge that serves the state. We work at both ends of it:
+- **We enable the research:** tools, systems, and support so scientists and staff can do their best work.
+- **We deliver the knowledge:** reliable data, maps, and digital services for researchers, decision-makers, communities, and the public.
+
+### How we work
+1. Start with the people we serve
+2. Work openly as one team
+3. Empower people, own outcomes
+4. Focus on outcomes, not process
+5. Keep it simple and sustainable
+6. Learn and improve
+7. Do less, better
+
+### Before we commit
+For any request or idea, we ask:
+1. Who does it serve, and what will it let them do?
+2. Is it among the most valuable things we could do now?
+3. Can we sustain it with the people and budget we have?
+4. Is there a simpler way to get the same result?
+
+### Working with us
+What you can expect: we listen first, explain options clearly, follow through, are open about priorities, and build things that last.
+
+What we ask: **bring us in early**, when you're planning a project, exploring an idea, or facing a problem. That's when our input does the most good and costs the least.
+
+> We measure ourselves not by the technology we deliver, but by the people we enable, the trust we build, and the value that lasts.
+
+---
+
 # Software Development Policies
 
 ## Python
